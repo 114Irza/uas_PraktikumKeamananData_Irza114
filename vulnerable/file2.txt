@@ -1,0 +1,2 @@
+File contoh kedua.
+Untuk demonstrasi kerentanan LFI.

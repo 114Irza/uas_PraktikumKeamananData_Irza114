@@ -1,0 +1,2 @@
+Another secure test file.
+More sample content.
